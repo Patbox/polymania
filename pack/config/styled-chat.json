@@ -61,7 +61,7 @@
       "strikethrough": true
     },
     "emoticons": {
-      "$emojibase:builtin:joypixels": "<white><font:'polymania:emoji'>${emoji}",
+      "$emojibase:builtin:joypixels": "<white><font 'polymania:emoji'>${emoji}",
       "shrug": "¯\\_(ツ)_/¯",
       "table": "(╯°□°）╯︵ ┻━┻",
       "item": "[%player:equipment_slot mainhand%]",
