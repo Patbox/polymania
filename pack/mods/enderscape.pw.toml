@@ -1,13 +1,13 @@
 name = "Enderscape"
-filename = "enderscape-fabric-3.0.2+mc26.2.jar"
+filename = "enderscape-fabric-3.0.5+mc26.3.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/btCrWvHr/versions/reWdPs2K/enderscape-fabric-3.0.2%2Bmc26.2.jar"
+url = "https://cdn.modrinth.com/data/btCrWvHr/versions/1VZBnRYm/enderscape-fabric-3.0.5%2Bmc26.3.jar"
 hash-format = "sha512"
-hash = "1ae61bec25867fbbe19d3c8b732f42d681667911de04e0c942806a81524186c0419749db61af5ed8c1432aaa21533296069703ee07e5a0fea5f2e856ef5f991d"
+hash = "654307e7582220a5d833953534aa6947eecba0d0e2c11e95a14ce0d6be69a2c19d08c75b86000e199dc44fcfac5da880556c73b24318212925e537dad6075953"
 
 [update]
 [update.modrinth]
 mod-id = "btCrWvHr"
-version = "reWdPs2K"
+version = "1VZBnRYm"

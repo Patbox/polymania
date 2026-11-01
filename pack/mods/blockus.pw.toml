@@ -1,13 +1,13 @@
 name = "Blockus"
-filename = "blockus-2.17.3+26.2.jar"
+filename = "blockus-2.18.3+26.3.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/zFiY2Go0/versions/wKScvq1F/blockus-2.17.3%2B26.2.jar"
+url = "https://cdn.modrinth.com/data/zFiY2Go0/versions/R1FTwpNk/blockus-2.18.3%2B26.3.jar"
 hash-format = "sha512"
-hash = "786502689ebc9530c7cad845398da5d4dff45e2b06badc098d9ed67357244279810c429dc1b781921ec3bc6317b89b82ebb500074acf7a8d1794223ef8fb2245"
+hash = "cb584c25ad055b96623ec5c4deef42463a6502e8b6f24ac2a6c4b61857aa5b4a76ac54ac12f9347ddfa92e03f564640f09860de3af2d23c18b5702a327a0c05e"
 
 [update]
 [update.modrinth]
 mod-id = "zFiY2Go0"
-version = "wKScvq1F"
+version = "R1FTwpNk"

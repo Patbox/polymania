@@ -1,13 +1,13 @@
 name = "KleeSlabs"
-filename = "kleeslabs-fabric-26.2-26.2.0.1.jar"
+filename = "kleeslabs-fabric-26.3-26.3.0.2.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/7uh75ruZ/versions/5UjTYBjC/kleeslabs-fabric-26.2-26.2.0.1.jar"
+url = "https://cdn.modrinth.com/data/7uh75ruZ/versions/kob8aIog/kleeslabs-fabric-26.3-26.3.0.2.jar"
 hash-format = "sha512"
-hash = "1bcd60dd42b25d171cba3e0e054b6fa695802f0159c5109bf173b025cec533950a96a0f3b6f3e8371f09cdbd964ad54134b75d85c0fcc98fc9f5ea2a1d1c4d01"
+hash = "1274cac1b05f029f244ed8cb229a9d0884637ea55b619dadeed66449946b287994a318090e69ff89270625a2d463057b538437f2917a7d39fd40b3de7f6aba41"
 
 [update]
 [update.modrinth]
 mod-id = "7uh75ruZ"
-version = "5UjTYBjC"
+version = "kob8aIog"

@@ -1,0 +1,13 @@
+name = "Toms Mobs"
+filename = "toms_mobs-3.2.0+26.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/PXaH6GuW/versions/RVfpSO1w/toms_mobs-3.2.0%2B26.3.jar"
+hash-format = "sha512"
+hash = "f6d8e2c53d9d2d412b0f6ca6cf68d26a76f2c3de332c816ba6b01c775fe74ac5b7574c13f7b309376be9d15cd1bf3aa08ec5c2fa16c42ce4aa290a0878cb0701"
+
+[update]
+[update.modrinth]
+mod-id = "PXaH6GuW"
+version = "RVfpSO1w"

@@ -1,13 +1,13 @@
 name = "ButterBee - CliffTree Mob Variants"
-filename = "ButterBee-1.0.6.jar"
+filename = "ButterBee-1.1.0-mod-26.3.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/91Xzenxx/versions/uxMkyfpa/ButterBee-1.0.6.jar"
-hash-format = "sha1"
-hash = "444f6aaf711b31425f4861e87ed3386f5eab1ad4"
+url = "https://cdn.modrinth.com/data/91Xzenxx/versions/kkqpR2sT/ButterBee-1.1.0-mod-26.3.jar"
+hash-format = "sha512"
+hash = "c8bfc6600fb742e18395da6bcaa93a4f9201465789285431abe7e563a89e350e52da816b4384c01135b9903d9f57877f31f12b20eb7fc8263b9acc487bd79da8"
 
 [update]
 [update.modrinth]
 mod-id = "91Xzenxx"
-version = "uxMkyfpa"
+version = "kkqpR2sT"

@@ -1,13 +1,13 @@
 name = "Polymer Patch for Lovely Snails"
-filename = "lovely-snails-polymer-patch-1.3.2.0+26.2.jar"
+filename = "lovely-snails-polymer-patch-1.4.0.0+26.3.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/pVPKtpgT/versions/xXieSbhH/lovely-snails-polymer-patch-1.3.2.0%2B26.2.jar"
+url = "https://cdn.modrinth.com/data/pVPKtpgT/versions/LI9UmAyC/lovely-snails-polymer-patch-1.4.0.0%2B26.3.jar"
 hash-format = "sha512"
-hash = "4fb76ff893a6144e6379f252ffa4dd242f15f23f3f4c98341c9b44e06ae4aa624b93d7644551a6467bd3eaad82b3339c78ba34b5640979f91c49cee457f4a804"
+hash = "6f60280c9edb71d3353139be56570c0af865c0826521d6ca61eade8db2c84f12f7773f1ab3a06042e80dc07af40a4a1a49d373f0cc3caaa3cdd1ccedb10e3456"
 
 [update]
 [update.modrinth]
 mod-id = "pVPKtpgT"
-version = "xXieSbhH"
+version = "LI9UmAyC"

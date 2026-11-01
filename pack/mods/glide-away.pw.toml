@@ -1,13 +1,13 @@
 name = "Glide Away!"
-filename = "glideaway-1.10.0+26.2.jar"
+filename = "glideaway-1.11.0+26.3-rc-1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/iWkVbeKr/versions/zEJwe7El/glideaway-1.10.0%2B26.2.jar"
+url = "https://cdn.modrinth.com/data/iWkVbeKr/versions/Z8AiDD6O/glideaway-1.11.0%2B26.3-rc-1.jar"
 hash-format = "sha512"
-hash = "fb7fa8318114be76c0c325c831980f45a1db622c0bf37b4c7b3fcd81a26f31e5e225b1afbff1e9ba82c0aeb71d9a014b74f217e7ef6449104a374adbba0295ef"
+hash = "cb3e0b21b098cad9c0ec38abd20640ddc31e07db38200a041135256ba6ada3076e0790cb7dd07d481c29f82fd63676c9180703ee141fd98b518a43b7b4378c6e"
 
 [update]
 [update.modrinth]
 mod-id = "iWkVbeKr"
-version = "zEJwe7El"
+version = "Z8AiDD6O"

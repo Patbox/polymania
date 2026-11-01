@@ -1,13 +1,13 @@
 name = "Polymer Patch for CC:Tweaked"
-filename = "cc-tweaked-polymer-patch-1.120.2.1+26.2.jar"
+filename = "cc-tweaked-polymer-patch-1.120.3.1+26.3.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/MfXTuV8J/versions/TADcGXzR/cc-tweaked-polymer-patch-1.120.2.1%2B26.2.jar"
+url = "https://cdn.modrinth.com/data/MfXTuV8J/versions/uoeaKi5h/cc-tweaked-polymer-patch-1.120.3.1%2B26.3.jar"
 hash-format = "sha512"
-hash = "c65b2ea8172a4297aea9d4638a68cdfc3011caa1b2c170230793511e52ab37b615eb7269cc7481da62592502df759a927276c646ed4ba75803ee228b0d856618"
+hash = "91309964eabd90b834f795e9aa09d26f9cc53f3216341976dd99cc92a138e21a5ebac7dcccc5c345a7075d66d91127f7b02b356db083ececf9b7c3d6adc02f6f"
 
 [update]
 [update.modrinth]
 mod-id = "MfXTuV8J"
-version = "TADcGXzR"
+version = "uoeaKi5h"

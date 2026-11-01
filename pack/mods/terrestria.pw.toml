@@ -1,13 +1,13 @@
 name = "Terrestria"
-filename = "terrestria-8.1.0-alpha.1.jar"
+filename = "terrestria-8.2.0-alpha.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/lsUDPMOT/versions/QcV0YfAP/terrestria-8.1.0-alpha.1.jar"
+url = "https://cdn.modrinth.com/data/lsUDPMOT/versions/K6mjWjWm/terrestria-8.2.0-alpha.1.jar"
 hash-format = "sha512"
-hash = "b8d06e9b89a2f7873a8a98ef38245e49bfbbf21325c2d483851789d9d1a900d7478be643645d99f535fb8eeade80a71203b655de36c09cf6c132895d3d5e9b71"
+hash = "f1e553bdac79433a627774783770d58368d427ef8784e4355f11ef78b408d4be66c6bec7d4b6b9b35020a49efe39746af26803c4af60ef381f95f3e1c02629eb"
 
 [update]
 [update.modrinth]
 mod-id = "lsUDPMOT"
-version = "QcV0YfAP"
+version = "K6mjWjWm"

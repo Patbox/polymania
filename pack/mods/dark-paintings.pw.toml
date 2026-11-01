@@ -1,13 +1,13 @@
 name = "Dark Paintings"
-filename = "DarkPaintings-fabric-MC26.2-26.2.0.1.jar"
+filename = "DarkPaintings-fabric-MC26.3-26.3.0.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/lFGQ4Hnk/versions/aymsGrDY/DarkPaintings-fabric-MC26.2-26.2.0.1.jar"
+url = "https://cdn.modrinth.com/data/lFGQ4Hnk/versions/SMj4ifBH/DarkPaintings-fabric-MC26.3-26.3.0.1.jar"
 hash-format = "sha512"
-hash = "b5eec7f76ad27dcf6d581ccb2e3420e60acd244938a77c6d0bcd3c69c20834388a83e985fe72ab3906f7307f93c59535b5c9d1cb232f20d398e23c6d118a5b0a"
+hash = "570d4d9e532fd6d677df52908fb4a190b532ebf725019b42cdc3b5ecf486c568d0f2a09fe4ed1d4c8f7f8af20961e59cca8d9afd4ed12fe75f74af72f9124f36"
 
 [update]
 [update.modrinth]
 mod-id = "lFGQ4Hnk"
-version = "aymsGrDY"
+version = "SMj4ifBH"

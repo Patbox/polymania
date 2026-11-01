@@ -1,13 +1,13 @@
 name = "Polymer Patch for Enderscape"
-filename = "enderscape-polymer-patch-3.0.1.1+26.2.jar"
+filename = "enderscape-polymer-patch-3.0.3.0+26.3.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/pR93ykIA/versions/tOGPcjq4/enderscape-polymer-patch-3.0.1.1%2B26.2.jar"
+url = "https://cdn.modrinth.com/data/pR93ykIA/versions/iDuGWP5Z/enderscape-polymer-patch-3.0.3.0%2B26.3.jar"
 hash-format = "sha512"
-hash = "6ca207831c9eb2273b2c85fd2be74ae63b33cac71738fa6086138e92ac27d69313967485fb3f86aa786b9eaae8ed7ba6e57d49160fb795fa9f1aa33106269ca6"
+hash = "8e248c2ca0021fc976699c99e5d2ce445c5c1aa2a4a25cac8d6fdec0d69daf0b3a3a3237ada53a947eb064461f69d0b6ae3b7d4d565707e42c7fc469d1385e71"
 
 [update]
 [update.modrinth]
 mod-id = "pR93ykIA"
-version = "tOGPcjq4"
+version = "iDuGWP5Z"

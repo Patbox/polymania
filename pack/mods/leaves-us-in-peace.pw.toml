@@ -1,13 +1,13 @@
 name = "Leaves Us In Peace"
-filename = "leaves_us_in_peace-1.13.1+MC26.2.x.jar"
+filename = "leaves_us_in_peace-1.14.0+MC26.3.x.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/IIpWIe1o/versions/zm5Wf39w/leaves_us_in_peace-1.13.1%2BMC26.2.x.jar"
+url = "https://cdn.modrinth.com/data/IIpWIe1o/versions/apF73NDo/leaves_us_in_peace-1.14.0%2BMC26.3.x.jar"
 hash-format = "sha512"
-hash = "ca73199a9bcd359940a485a5922a2bffb8c5de880005da4bb0b1d9c047326989b9b8ae03b6bfe42bb83e8790f3b707c517b3121fb59d056379624232e50a1dc2"
+hash = "3411fd4ff7e1213a8aff36c05ec821e5f9f6fdac720be37a442b12c1e573c2614d0db0094746f4b2e59d9569452a7b6e61d752851a5e5dc568b0473e43041404"
 
 [update]
 [update.modrinth]
 mod-id = "IIpWIe1o"
-version = "zm5Wf39w"
+version = "apF73NDo"

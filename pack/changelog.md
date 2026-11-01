@@ -1,3 +1,7 @@
+# 0.8.0-pre.1:
+- Updated all mods to versions compatible with 26.3.
+- Switched back to official release of Plushables.
+
 # 0.7.0:
 - Updated PolyFactory (0.12.1+26.2 -> 0.12.2+26.2): https://modrinth.com/mod/polyfactory/version/0.12.2+26.2
 - Updated Illager Expansion Recrafted (1.11.0+26.2 -> 1.11.1+26.2)

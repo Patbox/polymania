@@ -1,13 +1,13 @@
 name = "Polymer Patch for Trinkets Updated"
-filename = "trinkets-polymer-patch-4.1.0-rc.1.0+26.2.jar"
+filename = "trinkets-polymer-patch-4.2.0.0+26.3.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/G8hlgtEk/versions/4j4YqKKV/trinkets-polymer-patch-4.1.0-rc.1.0%2B26.2.jar"
+url = "https://cdn.modrinth.com/data/G8hlgtEk/versions/M114EjKM/trinkets-polymer-patch-4.2.0.0%2B26.3.jar"
 hash-format = "sha512"
-hash = "dffdfefcbd0156af6bc7a3ee29ad749decd6cb706f3095754227fe2bae92e8dbc77f22daf97e645d2938e53763880c3d00577a8342711d39779bcf6369aecf3a"
+hash = "b65acefb7e49c34bbbdb4fa2a6421265dec0f1bfcdce880cc1043d9ad726f47a17e11d638d3e9404eba505366e0688be3779e49d3d7ea379e4b4abac3b5809b1"
 
 [update]
 [update.modrinth]
 mod-id = "G8hlgtEk"
-version = "4j4YqKKV"
+version = "M114EjKM"

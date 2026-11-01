@@ -1,0 +1,13 @@
+name = "Micro Fighters"
+filename = "microfighters-1.1.3+26.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/mCLvosIh/versions/uHkSdLuR/microfighters-1.1.3%2B26.3.jar"
+hash-format = "sha512"
+hash = "650a136eb56212b37e8285ef58123890e559c076ef9ddc23699a28391535ef17234a34390a382b35b0067d7d44b091fdbaffd49f598e091261e90063d8c3ca50"
+
+[update]
+[update.modrinth]
+mod-id = "mCLvosIh"
+version = "uHkSdLuR"

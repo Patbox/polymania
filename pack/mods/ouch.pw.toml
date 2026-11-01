@@ -1,13 +1,13 @@
 name = "Ouch!"
-filename = "ouch-1.9.0+26.2.jar"
+filename = "ouch-1.10.0+26.3-rc-1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/nbxqFJCy/versions/qq3Y1YMb/ouch-1.9.0%2B26.2.jar"
+url = "https://cdn.modrinth.com/data/nbxqFJCy/versions/B3ImypFi/ouch-1.10.0%2B26.3-rc-1.jar"
 hash-format = "sha512"
-hash = "2ccdda2686c6cb823619916c9fc47cbd142be71ed58f23053da6ce26414dd5aefceff6dad913c0eb2f6ce205f87f541c72dcf46dd0ba56e6d2a7304e01485d49"
+hash = "9088553f3ca81326fe7781b241217285f1ccba66ed538fe3b13c1f4a24ec7f716c1bdbceb27e683a3b12ed8ff63d0cf1139fb1483b4e694382d9a934b9f8aff0"
 
 [update]
 [update.modrinth]
 mod-id = "nbxqFJCy"
-version = "qq3Y1YMb"
+version = "B3ImypFi"

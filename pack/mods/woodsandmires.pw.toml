@@ -1,7 +1,7 @@
 name = "woodsandmires"
-filename = "WoodsAndMires-2.1.2+26.2.jar"
+filename = "WoodsAndMires-2.1.2+26.3.jar"
 
 [download]
-url = "https://github.com/KiloCraft/WoodsAndMires/releases/download/2.1.2%2B26.2/WoodsAndMires-2.1.2+26.2.jar"
+url = "https://github.com/KiloCraft/WoodsAndMires/releases/download/2.1.2%2B26.3/WoodsAndMires-2.1.2+26.3.jar"
 hash-format = "sha256"
-hash = "785446e865764235875473971c530ae7f3b76c06863d2ca455011acc96b1a37e"
+hash = "12707e9de955560bf43683c4c610b572ebcbe2193119811a1ddecb0ef262638f"

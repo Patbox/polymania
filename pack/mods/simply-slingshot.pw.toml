@@ -1,13 +1,13 @@
 name = "Simply Slingshot"
-filename = "simply-slingshot-0.5.0+26.2.jar"
+filename = "simply-slingshot-0.6.0+26.3-rc-1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/msOhd0jl/versions/dCmD3Pu4/simply-slingshot-0.5.0%2B26.2.jar"
+url = "https://cdn.modrinth.com/data/msOhd0jl/versions/qenvTLZC/simply-slingshot-0.6.0%2B26.3-rc-1.jar"
 hash-format = "sha512"
-hash = "912f724711122867f31d597c7ce19c440a2fb4e80acaad584efe2592c7dae7425c2fed00eebaf76de5c483709b7b2d8927635f8119d08eb8bf105eef58a6919a"
+hash = "f6df2662e44d2d71dacb3eaf8d43f83d6064dd43faf497aac7494169637814fef18cae467913a1409f91b337b6f754597e76b169c3c592edff4bae7e0a8bde50"
 
 [update]
 [update.modrinth]
 mod-id = "msOhd0jl"
-version = "dCmD3Pu4"
+version = "qenvTLZC"

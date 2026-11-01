@@ -1,13 +1,13 @@
 name = "Polymer - Quality of Life"
-filename = "polymer-qol-1.0.3+26.2.jar"
+filename = "polymer-qol-1.0.3+26.3.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/EsaSOXRN/versions/r2p7EP64/polymer-qol-1.0.3%2B26.2.jar"
+url = "https://cdn.modrinth.com/data/EsaSOXRN/versions/SAc3ny2K/polymer-qol-1.0.3%2B26.3.jar"
 hash-format = "sha512"
-hash = "9a647d8a3f63b911bcae99b4720fc1b2f91ad598ab14e270b0a456f8a6ec671558002509b880a0a6a700839b2742ddb752fe415607d59e93315d212e3ecec2a1"
+hash = "11e9d0f0203c12c571a981306a460f821bcfc1ebdfedb3313b01d92dd5a4a8ff325280c3a5cc2ac782675d5c037f6218e723d388ca646b72e4514f62713cb13c"
 
 [update]
 [update.modrinth]
 mod-id = "EsaSOXRN"
-version = "r2p7EP64"
+version = "SAc3ny2K"

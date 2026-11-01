@@ -1,13 +1,13 @@
 name = "Illager Expansion Recrafted"
-filename = "illager_expansion-1.11.1+26.2.jar"
+filename = "illager_expansion-1.12.0+26.3.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/zkp424MG/versions/LaFB1JrG/illager_expansion-1.11.1%2B26.2.jar"
+url = "https://cdn.modrinth.com/data/zkp424MG/versions/f9BEZQKW/illager_expansion-1.12.0%2B26.3.jar"
 hash-format = "sha512"
-hash = "5f3bcf882dc90d1e2440c92e61af19a0017b64abae73e7e97c88ff6ff827c0c7b97b809f00a7dee7a41019792678383e5d69df9815d6e6f003c06f1cba6025dd"
+hash = "4534bd2400a9177ffc9e28759105f7fc1b79f6974d238127da060500bc157be6d5424b0d4523ab4dcbf9a7c57b33a4202b36dfdd07babf368eaf33b994b202f4"
 
 [update]
 [update.modrinth]
 mod-id = "zkp424MG"
-version = "LaFB1JrG"
+version = "f9BEZQKW"

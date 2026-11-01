@@ -1,13 +1,13 @@
 name = "Booklet"
-filename = "booklet-0.3.2+26.2.jar"
+filename = "booklet-0.4.0+26.3.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/xxtIpapP/versions/qOR95Mme/booklet-0.3.2%2B26.2.jar"
-hash-format = "sha1"
-hash = "fd2cef3b1deffba9797909d3506e9713ccabc4ff"
+url = "https://cdn.modrinth.com/data/xxtIpapP/versions/j6cHYosK/booklet-0.4.0%2B26.3.jar"
+hash-format = "sha512"
+hash = "1c82ba602dd4af3635553ce3332323a13b732c30e0ffbea7d1cd9ce1af741ecdfaa4273295d9f53285346ed0e223c62a79dda1177ada89646b93669dc7fcd8f2"
 
 [update]
 [update.modrinth]
 mod-id = "xxtIpapP"
-version = "qOR95Mme"
+version = "j6cHYosK"

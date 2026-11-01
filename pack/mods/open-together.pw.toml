@@ -1,13 +1,13 @@
 name = "Open Together"
-filename = "OpenTogether-v26.2.0-mc26.2.x-Fabric.jar"
+filename = "opentogether-v26.3.0-mc26.3.x+fabric.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/ssyvO6WG/versions/gIr9IIe3/OpenTogether-v26.2.0-mc26.2.x-Fabric.jar"
+url = "https://cdn.modrinth.com/data/ssyvO6WG/versions/CtzKCBur/opentogether-v26.3.0-mc26.3.x%2Bfabric.jar"
 hash-format = "sha512"
-hash = "d0c14d1c0c00542c298e6b2161813516ce654ef4e957adbf63f9501cebbd8a8efe303ae7361ec742bcce5ca7d1ed7b9aad0a94c9c4ba97871a2d5b78622f4881"
+hash = "24ba5047f6fbe32696f5e19f9a9eac8262750dbeb06ef356c405f8f1f7d8cd702a32650496989142aabff12babdd6f50cf9ff7c4fbc504d51010e641ec1b32f0"
 
 [update]
 [update.modrinth]
 mod-id = "ssyvO6WG"
-version = "gIr9IIe3"
+version = "CtzKCBur"

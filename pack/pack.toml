@@ -6,11 +6,11 @@ pack-format = "packwiz:1.1.0"
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "0428d76b31f9de8e83ef988e53dd76d394daac4305d69e0d08178cb6e3f2c660"
+hash = "9984a63f610380983787014581ac20d04213e50bb4105ba72c1073eb1795a20a"
 
 [versions]
-fabric = "0.19.3"
-minecraft = "26.2"
+fabric = "0.20.1"
+minecraft = "26.3"
 
 [options]
 datapack-folder = "resources/common/required"

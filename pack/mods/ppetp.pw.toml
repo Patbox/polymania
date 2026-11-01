@@ -1,13 +1,13 @@
 name = "PPeTP"
-filename = "proper-pet-tp-1.2.5.jar"
+filename = "proper-pet-tp-1.2.6.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/KbPewBWv/versions/dPJwlGax/proper-pet-tp-1.2.5.jar"
+url = "https://cdn.modrinth.com/data/KbPewBWv/versions/L2hHTHyp/proper-pet-tp-1.2.6.jar"
 hash-format = "sha512"
-hash = "154be58609dbb29f1e00174c7fe9e1d14b2582df27859f26f37755b63896f3b701aafaebf40470853ea5f721565c76f1eb992f0681c13db12fb95dc129e59a7c"
+hash = "64eea6cea34b6f63ae5887f32ca07543dd1a4660bf8048eae7be47ee59b5152bedda2585bb2d1067b836a08e1654d8e95c52621072f81cf18de7a4246f584463"
 
 [update]
 [update.modrinth]
 mod-id = "KbPewBWv"
-version = "dPJwlGax"
+version = "L2hHTHyp"

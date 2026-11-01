@@ -1,13 +1,13 @@
 name = "Simple Update Checker"
-filename = "simpleupdatechecker-1.6.0+26.2.jar"
+filename = "simpleupdatechecker-1.7.0+26.3-rc-1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/s5pYJlew/versions/4qwUF3dP/simpleupdatechecker-1.6.0%2B26.2.jar"
+url = "https://cdn.modrinth.com/data/s5pYJlew/versions/q9hhVW4H/simpleupdatechecker-1.7.0%2B26.3-rc-1.jar"
 hash-format = "sha512"
-hash = "6703dbf0736c280bd7dcb4ceeb5bc67fd1ed0e8833ae8dd8e1a4e9e98a3f0c2d3895ec98eb53566986fb313327fe5de04410e8c25fbd09e1b9cf242ce8655587"
+hash = "08b961433028ecced59d7d7e98e7b127f15faf8386aac73a57b12e65010f35a14ab619d1ff6b7ae064748dd19906c0ce4478d619738d8e0c59fb01ee35b760fd"
 
 [update]
 [update.modrinth]
 mod-id = "s5pYJlew"
-version = "4qwUF3dP"
+version = "q9hhVW4H"

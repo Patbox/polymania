@@ -1,13 +1,13 @@
 name = "Armor Stand Editor"
-filename = "armor-stand-editor-2.13.0+26.2.jar"
+filename = "armor-stand-editor-2.14.0+26.3-rc-1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/Ef9ZREBZ/versions/UUlTxbmr/armor-stand-editor-2.13.0%2B26.2.jar"
+url = "https://cdn.modrinth.com/data/Ef9ZREBZ/versions/50ThJoyO/armor-stand-editor-2.14.0%2B26.3-rc-1.jar"
 hash-format = "sha512"
-hash = "59ed23de7f5fde8c7820673057a408f84366f2dafc890697fef45a4dc9eaae6e79be13ca26b22a215dbac1615e93b753621ca63a06f7b3d51e7515f8d183884a"
+hash = "5ec72aaf4a775d01645f80a30eb2b122abb45fb5003cab9aebc3007e05a9dc8a60296bd27abf8c9ae6768a2ef5151df76fa3891a71cefed47e947140f65069ea"
 
 [update]
 [update.modrinth]
 mod-id = "Ef9ZREBZ"
-version = "UUlTxbmr"
+version = "50ThJoyO"
