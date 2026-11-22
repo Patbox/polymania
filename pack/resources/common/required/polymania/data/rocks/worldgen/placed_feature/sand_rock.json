@@ -1,48 +1,41 @@
 {
   "feature": {
     "type": "minecraft:simple_block",
-    "config": {
-      "to_place": {
-        "type": "minecraft:weighted_state_provider",
-        "entries": [
-          {
-            "data": {
-              "Name": "rocks:sand_rock",
-              "Properties": {
-                "variation": "tiny"
-              }
-            },
-            "weight": 10
+    "to_place": {
+      "type": "minecraft:weighted",
+      "entries": [
+        {
+          "data": "rocks:sand_rock",
+          "weight": 10
+        },
+        {
+          "data": {
+            "id": "rocks:sand_rock",
+            "properties": {
+              "variation": "small"
+            }
           },
-          {
-            "data": {
-              "Name": "rocks:sand_rock",
-              "Properties": {
-                "variation": "small"
-              }
-            },
-            "weight": 7
+          "weight": 7
+        },
+        {
+          "data": {
+            "id": "rocks:sand_rock",
+            "properties": {
+              "variation": "medium"
+            }
           },
-          {
-            "data": {
-              "Name": "rocks:sand_rock",
-              "Properties": {
-                "variation": "medium"
-              }
-            },
-            "weight": 5
+          "weight": 5
+        },
+        {
+          "data": {
+            "id": "rocks:sand_rock",
+            "properties": {
+              "variation": "large"
+            }
           },
-          {
-            "data": {
-              "Name": "rocks:sand_rock",
-              "Properties": {
-                "variation": "large"
-              }
-            },
-            "weight": 1
-          }
-        ]
-      }
+          "weight": 1
+        }
+      ]
     }
   },
   "placement": [
@@ -70,8 +63,8 @@
         "type": "minecraft:all_of",
         "predicates": [
           {
-            "type": "minecraft:matching_blocks",
-            "blocks": "minecraft:air"
+            "type": "minecraft:matching_block_tag",
+            "tag": "minecraft:air"
           },
           {
             "type": "minecraft:matching_blocks",

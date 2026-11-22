@@ -1,9 +1,42 @@
 {
   "feature": {
-    "type": "minecraft:underwater_seashell",
-    "config": {
-      "probability": 1.0
-    }
+    "type": "minecraft:underwater",
+    "block": {
+      "type": "minecraft:weighted",
+      "entries": [
+        {
+          "data": {
+            "id": "rocks:seashell",
+            "properties": {
+              "variation": "yellow",
+              "waterlogged": "true"
+            }
+          },
+          "weight": 7
+        },
+        {
+          "data": {
+            "id": "rocks:seashell",
+            "properties": {
+              "variation": "pink",
+              "waterlogged": "true"
+            }
+          },
+          "weight": 2
+        },
+        {
+          "data": {
+            "id": "rocks:seashell",
+            "properties": {
+              "variation": "white",
+              "waterlogged": "true"
+            }
+          },
+          "weight": 6
+        }
+      ]
+    },
+    "probability": 1.0
   },
   "placement": [
     {

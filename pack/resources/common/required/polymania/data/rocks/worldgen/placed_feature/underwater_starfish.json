@@ -1,9 +1,42 @@
 {
   "feature": {
-    "type": "minecraft:underwater_starfish",
-    "config": {
-      "probability": 1.0
-    }
+    "type": "minecraft:underwater",
+    "block": {
+      "type": "minecraft:weighted",
+      "entries": [
+        {
+          "data": {
+            "id": "rocks:starfish",
+            "properties": {
+              "variation": "red",
+              "waterlogged": "true"
+            }
+          },
+          "weight": 6
+        },
+        {
+          "data": {
+            "id": "rocks:starfish",
+            "properties": {
+              "variation": "pink",
+              "waterlogged": "true"
+            }
+          },
+          "weight": 7
+        },
+        {
+          "data": {
+            "id": "rocks:starfish",
+            "properties": {
+              "variation": "orange",
+              "waterlogged": "true"
+            }
+          },
+          "weight": 2
+        }
+      ]
+    },
+    "probability": 1.0
   },
   "placement": [
     {

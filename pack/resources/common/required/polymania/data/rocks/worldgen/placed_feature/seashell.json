@@ -1,48 +1,40 @@
 {
   "feature": {
     "type": "minecraft:simple_block",
-    "config": {
-      "to_place": {
-        "type": "minecraft:weighted_state_provider",
-        "entries": [
-          {
-            "data": {
-              "Name": "rocks:seashell",
-              "Properties": {
-                "variation": "yellow",
-                "waterlogged": "false"
-              }
-            },
-            "weight": 7
+    "to_place": {
+      "type": "minecraft:weighted",
+      "entries": [
+        {
+          "data": {
+            "id": "rocks:seashell",
+            "properties": {
+              "variation": "yellow",
+              "waterlogged": "false"
+            }
           },
-          {
-            "data": {
-              "Name": "rocks:seashell",
-              "Properties": {
-                "variation": "pink",
-                "waterlogged": "false"
-              }
-            },
-            "weight": 2
+          "weight": 7
+        },
+        {
+          "data": "rocks:seashell",
+          "weight": 2
+        },
+        {
+          "data": {
+            "id": "rocks:seashell",
+            "properties": {
+              "variation": "white",
+              "waterlogged": "false"
+            }
           },
-          {
-            "data": {
-              "Name": "rocks:seashell",
-              "Properties": {
-                "variation": "white",
-                "waterlogged": "false"
-              }
-            },
-            "weight": 6
-          }
-        ]
-      }
+          "weight": 6
+        }
+      ]
     }
   },
   "placement": [
     {
       "type": "minecraft:count",
-      "count": 1
+      "count": 3
     },
     {
       "type": "minecraft:rarity_filter",
@@ -64,8 +56,8 @@
         "type": "minecraft:all_of",
         "predicates": [
           {
-            "type": "minecraft:matching_blocks",
-            "blocks": "minecraft:air"
+            "type": "minecraft:matching_block_tag",
+            "tag": "minecraft:air"
           },
           {
             "type": "minecraft:matching_blocks",

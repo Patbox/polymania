@@ -1,12 +1,12 @@
 name = "Polymania"
 author = "Patbox"
-version = "<MODPACKVERSION>"
+version = "0.8.0"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "9984a63f610380983787014581ac20d04213e50bb4105ba72c1073eb1795a20a"
+hash = "3651a5f633abbadc8adaba3734dc6544924d81cd09e1976b2b7432a4bdd11c03"
 
 [versions]
 fabric = "0.20.1"

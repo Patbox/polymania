@@ -1,9 +1,22 @@
 {
   "feature": {
-    "type": "minecraft:snowy_geyser",
-    "config": {
-      "probability": 1.0
-    }
+    "type": "minecraft:snowy",
+    "block": {
+      "type": "minecraft:weighted",
+      "entries": [
+        {
+          "data": {
+            "id": "rocks:geyser",
+            "properties": {
+              "active": "false",
+              "snowy": "true"
+            }
+          },
+          "weight": 1
+        }
+      ]
+    },
+    "probability": 1.0
   },
   "placement": [
     {

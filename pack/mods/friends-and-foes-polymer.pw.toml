@@ -1,13 +1,13 @@
 name = "Polymer Patch for Friends&Foes"
-filename = "friends-and-foes-patch-5.0.3-0+26.3.jar"
+filename = "friends-and-foes-patch-5.0.4-0+26.3.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/67luhYti/versions/WTRaHThp/friends-and-foes-patch-5.0.3-0%2B26.3.jar"
+url = "https://cdn.modrinth.com/data/67luhYti/versions/2GKmK801/friends-and-foes-patch-5.0.4-0%2B26.3.jar"
 hash-format = "sha512"
-hash = "535c16cefd5f52876bf086701bfb755e8cfb3db95a5bf11b7b47e64375a6860a80acff4adb9e4bb7d55ffa227dcfe866fa52cb2eae920e95e7e23e7bc1b25507"
+hash = "6ed10344cc5ca2d2b3030770ca60e8376eef5c3aee98acf2e1e6e86488abef119c0988414db9379b3242e9ba11cdf265fe4347cef34e8c0257baa308bab98d4b"
 
 [update]
 [update.modrinth]
 mod-id = "67luhYti"
-version = "WTRaHThp"
+version = "2GKmK801"

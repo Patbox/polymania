@@ -1,7 +1,7 @@
 name = "chalk"
-filename = "chalk-3.1.1-polymania+26.2.jar"
+filename = "chalk-3.1.1-polymania+26.3.jar"
 
 [download]
-url = "https://github.com/PolymaniaForks/Chalk/releases/download/3.1.1-polymania%2B26.2/chalk-3.1.1-polymania+26.2.jar"
+url = "https://github.com/PolymaniaForks/Chalk/releases/download/3.1.1-polymania%2B26.3/chalk-3.1.1-polymania+26.3.jar"
 hash-format = "sha256"
-hash = "2db14e77ce06a8c77abda4969028037aa033b49f8a969f69e086e5662b31c287"
+hash = "ccbb94237fa9190c0d7f6b3ef5fe99c6dfc5029fcc2424b771b5110963375965"

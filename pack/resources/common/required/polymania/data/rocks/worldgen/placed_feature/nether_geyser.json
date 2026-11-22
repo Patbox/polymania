@@ -1,20 +1,10 @@
 {
   "feature": {
     "type": "minecraft:simple_block",
-    "config": {
-      "to_place": {
-        "type": "minecraft:weighted_state_provider",
-        "entries": [
-          {
-            "data": {
-              "Name": "rocks:nether_geyser",
-              "Properties": {
-                "active": "false"
-              }
-            },
-            "weight": 1
-          }
-        ]
+    "to_place": {
+      "id": "rocks:nether_geyser",
+      "properties": {
+        "active": "false"
       }
     }
   },
@@ -51,8 +41,8 @@
         "type": "minecraft:all_of",
         "predicates": [
           {
-            "type": "minecraft:matching_blocks",
-            "blocks": "minecraft:air"
+            "type": "minecraft:matching_block_tag",
+            "tag": "minecraft:air"
           },
           {
             "type": "minecraft:matching_blocks",
