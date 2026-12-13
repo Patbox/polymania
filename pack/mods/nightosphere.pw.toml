@@ -1,13 +1,13 @@
 name = "Nightosphere"
-filename = "nightosphere-3.3.jar"
+filename = "nightosphere-3.4.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/tdv7lfX5/versions/1Owq72DI/nightosphere-3.3.jar"
+url = "https://cdn.modrinth.com/data/tdv7lfX5/versions/1uEV6Ng9/nightosphere-3.4.jar"
 hash-format = "sha512"
-hash = "480d110f1f212e385bda838e89fb79510c0b122b17af0e48975a781b74dc36d339ff6a85739659270da2e27ac6835d8d1c83a8312bbdc717745d1e7432fe699b"
+hash = "a1e5500f771d004d5ec5d346e085ab073cc4a3c018a4aabbc6142171fa47d2b4a31f27c706acc746a3dfa527503936bf3095387da781042d2b8e479216dd80f2"
 
 [update]
 [update.modrinth]
 mod-id = "tdv7lfX5"
-version = "1Owq72DI"
+version = "1uEV6Ng9"

@@ -1,13 +1,13 @@
 name = "PolyDecorations"
-filename = "polydecorations-0.13.4+26.3.jar"
+filename = "polydecorations-0.13.5+26.3.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/5710VC7f/versions/sQwcggNm/polydecorations-0.13.4%2B26.3.jar"
+url = "https://cdn.modrinth.com/data/5710VC7f/versions/Wrq5jxcT/polydecorations-0.13.5%2B26.3.jar"
 hash-format = "sha512"
-hash = "73a407691d2a5a1ec94b0106950938f57ff08ad6d239fa23b84fcb84708448d28015f6547c4b77cc6fb1437a68ccc312bdbb2e02d54ab6e964d70f665f6c2d9f"
+hash = "bc6d4fed50a5d2d139f53aee94a1685468fb34f8b21852f846a50fb4e610ea55f512fba0773b1ffd6a62c585e325dd6e8322b1ab8ac14e638d01e8c2f3c44f22"
 
 [update]
 [update.modrinth]
 mod-id = "5710VC7f"
-version = "sQwcggNm"
+version = "Wrq5jxcT"

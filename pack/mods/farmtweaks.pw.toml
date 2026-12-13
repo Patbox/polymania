@@ -1,13 +1,13 @@
 name = "FarmTweaks"
-filename = "farmtweaks-2.3a.jar"
+filename = "farmtweaks-2.3b.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/okvumKPb/versions/1Rwl4l40/farmtweaks-2.3a.jar"
+url = "https://cdn.modrinth.com/data/okvumKPb/versions/dgTj9NNV/farmtweaks-2.3b.jar"
 hash-format = "sha512"
-hash = "6d362761dc6331825fd0c4d89b248a067795784c11dc8309132cd38cd809edb957275d8a43a18542cc603a2d65e091272ea10e435415f05889f6b3dbba49d36e"
+hash = "43ac4f2e401a1e174b75d88e74f37d64005fe2142e61edcd15aa9a223d84b426f8380fbfc24043762a5886cfb30d1a46a591921f89b2711e6540adf24ea89018"
 
 [update]
 [update.modrinth]
 mod-id = "okvumKPb"
-version = "1Rwl4l40"
+version = "dgTj9NNV"

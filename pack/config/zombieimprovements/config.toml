@@ -1,0 +1,15 @@
+# Don't change this! Version used to track needed updates.
+version = 1
+leaderRedAura = false
+leaderIncreasedDamage = true
+damageIncreaseFormula = "r*1.5+3"
+leaderSizeIncrease = 0.125
+leaderUniqueTexture = false
+leaderUniqueSounds = true
+leaderNamePrefix = true
+reinforcementSpawnSounds = true
+spawnSoundVolume = 1.0
+onlyLeaderSpawnsReinforcements = false
+noLeaderFromSpawners = false
+noReinforcementsFromSpawners = false
+leaderMaxSpawnChance = 0.05

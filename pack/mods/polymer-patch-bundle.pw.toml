@@ -1,13 +1,13 @@
 name = "Polymer Patch Bundle"
-filename = "polymer-patch-bundle-1.1.8+26.3.jar"
+filename = "polymer-patch-bundle-1.1.9+26.3.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/WhjutnwJ/versions/9L0Qp9De/polymer-patch-bundle-1.1.8%2B26.3.jar"
+url = "https://cdn.modrinth.com/data/WhjutnwJ/versions/ownYat0h/polymer-patch-bundle-1.1.9%2B26.3.jar"
 hash-format = "sha512"
-hash = "4d31da902f16fc8b6476df732def6530ee8b8f591f80662b031919f2fd4f149ed45047c398f35976f1c83451828c8e97c92ec0886f38b30580fcfaf1842cacc9"
+hash = "4c24400e3a631b2912accbe8f748519808182d8bda570b9918c6850a1b13efe00b37692fe8ac23ff95a6feb6377e99e960ed4ec78694967ef30e6de203c0ac5b"
 
 [update]
 [update.modrinth]
 mod-id = "WhjutnwJ"
-version = "9L0Qp9De"
+version = "ownYat0h"

@@ -9,6 +9,10 @@
 			{
 				"namespace": "computercraft",
 				"path": "recipes/[a-z]*"
+			},
+			{
+				"namespace": "clifftree",
+				"path": "lithostitched/worldgen_modifier/([a-z]*)_fog.json"
 			}
 		]
 	}

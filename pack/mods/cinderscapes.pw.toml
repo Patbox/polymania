@@ -1,13 +1,13 @@
 name = "Cinderscapes"
-filename = "cinderscapes-6.2.0-alpha.1.jar"
+filename = "cinderscapes-6.2.0-alpha.2.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/QC4wcUXZ/versions/O07NQfno/cinderscapes-6.2.0-alpha.1.jar"
+url = "https://cdn.modrinth.com/data/QC4wcUXZ/versions/wp21kc08/cinderscapes-6.2.0-alpha.2.jar"
 hash-format = "sha512"
-hash = "8de2649edc8bf0e4b1f6096a4627e68b7eb2bb54d665705bf3d7c37ad30594c52e4ffbd0a00567552212a474aa8ec21ebfc18b1fc1dfb58c989bb91ac2df1d2d"
+hash = "27e14750504700871fa93b5611294c85f97d79542b85e8e66570c7f34ac6bf1b9373a13a7f2d4eb529cfa5a734bfd4ecdd6241b3d5935e0972d9ad98d354c357"
 
 [update]
 [update.modrinth]
 mod-id = "QC4wcUXZ"
-version = "O07NQfno"
+version = "wp21kc08"

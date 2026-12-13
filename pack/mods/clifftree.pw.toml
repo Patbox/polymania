@@ -1,13 +1,13 @@
-name = "Cliff under a Tree (CliffTree)"
-filename = "clifftree-4.0.2-fabric-26.3.jar"
+name = "CliffTree"
+filename = "clifftree-4.0.4-fabric-26.3.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/59ypHk8x/versions/hI75vR1l/clifftree-4.0.2-fabric-26.3.jar"
+url = "https://cdn.modrinth.com/data/59ypHk8x/versions/1yT3AF1H/clifftree-4.0.4-fabric-26.3.jar"
 hash-format = "sha512"
-hash = "ad44e59b3f8022150c9abfafc6b240c04ebb284c6a3b94870ad39a2841bf60579bc97752e9b5d010215dc20ea7418144901192a0ab61b8b3cff6824176fe05f0"
+hash = "a4cf9eb5a10935f8133b9ebcdd2fd58b4c55ee71f74952e3b7cb31607f57f661939f76e155528f22fefafdc61244496b6de022e51d6fe07e7b087917eb5e6555"
 
 [update]
 [update.modrinth]
 mod-id = "59ypHk8x"
-version = "hI75vR1l"
+version = "1yT3AF1H"

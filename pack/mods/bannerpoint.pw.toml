@@ -1,0 +1,13 @@
+name = "Bannerpoint"
+filename = "bannerpoint-fabric-1.2.0+26.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/IfTBNyjQ/versions/OdEOdXVn/bannerpoint-fabric-1.2.0%2B26.3.jar"
+hash-format = "sha512"
+hash = "8e21641e1397b547cce6fba5c908160a9386355de07bdf02365db15f286b3f53e753b1df4f8028cfbe2935e53d3acec9021668a88f0722578f170d07e73d3458"
+
+[update]
+[update.modrinth]
+mod-id = "IfTBNyjQ"
+version = "OdEOdXVn"

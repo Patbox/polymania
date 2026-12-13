@@ -1,3 +1,42 @@
+# 0.8.1:
+- Added Deeper Delvings by pajic: https://modrinth.com/mod/deeper-delvings
+  - Adds new mineshaft and dungeon variants, as well a new spider variant and few blocks.
+  - Deepslate Dungeon variants are disabled temponarily, as to not duplicate the Mossy Deepslate blocks.
+  - Handle via Polymer Patch by Patbox: https://modrinth.com/mod/deeper-delvings-polymer
+- Added Bannerpoint by pajic: https://modrinth.com/mod/bannerpoint
+  - Allows you to turn banners into waypoints on the locator bar.
+- Added Zombie Improvements by pajic: https://modrinth.com/mod/zombieimprovements
+  - Visual effects won't apply due to practical limitaitons.
+  - Improves zombie leaders / reinforcements mechanics.
+- Added Confortable Campfires by Cassian: https://modrinth.com/mod/comfortable-campfires
+  - Makes Campfires give player regeneration effect.
+- Added ViaFabric:
+  - Allows joining from 26.4 clients.
+  - Will be there until update to next MC version.
+- Updated PolyFactory (0.13.1+26.3 -> 0.13.3+26.3): https://modrinth.com/mod/polyfactory/version/0.13.2+26.3
+- Updated Cliff under a Tree (CliffTree) (4.0.2-fabric-26.3 -> 4.0.4-fabric-26.3): https://modrinth.com/datapack/clifftree/version/4.0.3-fabric-26.3
+- Updated Blockus (2.18.4+26.3 -> 2.18.5+26.3): https://modrinth.com/mod/blockus/version/2.18.5+26.3
+- Updated Fabric API (0.166.2+26.3 -> 0.169.4+26.3)
+- Updated Terrestria (8.2.0-alpha.1 -> 8.2.0-alpha.2)
+- Updated YetAnotherConfigLib (YACL) (3-3.9.7+26.3-fabric -> 3-3.9.12+26.3-fabric)
+- Updated Balm (26.3-26.3.0.3 -> 26.3-26.3.0.4)
+- Updated Cloth Config API (26.3.159 -> 26.3.172)
+- Updated Puzzles Lib (26.3.18-mc26.3.x+fabric -> 26.3.19-mc26.3.x+fabric)
+- Updated Farmer's Delight Refabricated (26.3-3.6.30+refabricated -> 26.3-3.6.31+refabricated)
+- Updated Polymer (0.18.7+26.3 -> 0.18.8+26.3)
+- Updated Architectury API (22.0.6 -> 22.1.7)
+- Updated Lithium (0.26.4+mc26.3 -> 0.26.6+mc26.3)
+- Updated Cinderscapes (6.2.0-alpha.1 -> 6.2.0-alpha.2)
+- Updated PolyDecorations (0.13.4+26.3 -> 0.13.5+26.3)
+- Updated Fabric Language Kotlin (1.14.2+kotlin.2.4.21 -> 1.14.4+kotlin.2.5.0)
+- Updated Friends&Foes (Fabric/Quilt) (5.0.5+mc26.3 -> 5.0.6+mc26.3)
+- Updated Lithostitched (2.0.6-fabric-26.3 -> 2.0.8-fabric-26.3)
+- Updated spark (1.10.187-fabric -> 1.10.199-fabric)
+- Updated FarmTweaks (2.3a -> 2.3b)
+- Updated Polymer Patch Bundle (1.1.8+26.3 -> 1.1.9+26.3)
+- Updated Nightosphere (3.3 -> 3.4)
+- Removed Open Together and Puzzles Lib
+
 # 0.8.0:
 - Updated to Minecraft 26.3
 - Updated all mods to versions compatible with 26.3.

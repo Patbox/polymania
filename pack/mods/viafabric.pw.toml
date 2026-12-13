@@ -1,0 +1,13 @@
+name = "ViaFabric"
+filename = "ViaFabric-0.4.22+203-26.x.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/YlKdE5VK/versions/wNLPnJK1/ViaFabric-0.4.22%2B203-26.x.jar"
+hash-format = "sha512"
+hash = "79b5113ba65dd48c400a6c0a04590603bbf94f234082b7d0390d7f5e3f8883b0839e2d1a72719dbce6bfb9ede7c426bd88c13cf4cf85fbcbe756fed6d1dd383c"
+
+[update]
+[update.modrinth]
+mod-id = "YlKdE5VK"
+version = "wNLPnJK1"

@@ -1,0 +1,68 @@
+# Don't change this! Version used to track needed updates.
+version = 1
+deepslateMineshaftVariant = true
+netherMineshafts = true
+deepslateDungeonVariant = true
+deepslateDungeonMossyBlock = "blockus:mossy_cobbled_deepslate"
+
+[netherDungeons]
+netherWastes = true
+netherWastesBlazeChance = 0.0
+soulSandValley = true
+soulSandValleyWitherSkeletonChance = 0.0
+basaltDeltas = true
+crimsonForest = true
+warpedForest = true
+
+[chestVariants]
+goldenBastionChests = true
+goldenRuinedPortalChests = true
+fortressCoffers = true
+endCityReliquaries = true
+deepslateAncientCityChests = true
+mossyStructureChests = true
+overgrownStructureChests = true
+crimsonChest = "deeper_delvings:crimson_chest"
+warpedChest = "deeper_delvings:warped_chest"
+goldenChest = "deeper_delvings:golden_chest"
+deepslateChest = "deeper_delvings:deepslate_chest"
+mossyDeepslateChest = "deeper_delvings:mossy_deepslate_chest"
+mossyChest = "deeper_delvings:mossy_chest"
+overgrownChest = "deeper_delvings:overgrown_chest"
+soulUrn = "deeper_delvings:soul_urn"
+basaltCrucible = "deeper_delvings:basalt_crucible"
+netherBrickCoffer = "deeper_delvings:nether_brick_coffer"
+purpurReliquary = "deeper_delvings:purpur_reliquary"
+crimsonChestMinecart = "deeper_delvings:crimson_chest_minecart"
+warpedChestMinecart = "deeper_delvings:warped_chest_minecart"
+deepslateChestMinecart = "deeper_delvings:deepslate_chest_minecart"
+
+[bonusChests]
+mansionChests = false
+monumentChests = false
+
+[oreSizeMultipliers]
+minMult = 1.0
+maxMult = 1.0
+multMaxY = 192
+multMidY = 96
+multMinY = 0
+
+[structureSpawnMultipliers]
+dungeonChanceMult = 1.0
+mineshaftChanceMult = 1.0
+
+[modIntegration]
+fierySpiderBiomes = [
+    "clifftree:inferno"
+]
+lanternsBelongOnWallsCompat = true
+cliffTreeCompat = true
+dungeonsAndTavernsCompat = true
+enderscapeCompat = true
+explorifyCompat = true
+formationsNetherCompat = true
+formationsOverworldCompat = true
+
+[misc]
+caveAmbientSoundFrequency = 6000

@@ -1,13 +1,13 @@
 name = "PolyFactory"
-filename = "polyfactory-0.13.1+26.3.jar"
+filename = "polyfactory-0.13.3+26.3.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/MikpSrAF/versions/DhLPqzcn/polyfactory-0.13.1%2B26.3.jar"
+url = "https://cdn.modrinth.com/data/MikpSrAF/versions/dUDC4cJQ/polyfactory-0.13.3%2B26.3.jar"
 hash-format = "sha512"
-hash = "22540fb3abe677cd282fb2ed9d3bc680097a2e3cc31d39af0b46dbb6d9b4ffd739c62698d0d219749feee4e1e559c0489f51f375768a92f59e3e62621a91afb8"
+hash = "4c2e8b8db402fcedd321c176f340b3ebac2e37a489199bebb0431c6f49feee61f2f912cb531f7f00712dc4bf034968ef0f2ffcb4fa8b4ecef6fccc891555e360"
 
 [update]
 [update.modrinth]
 mod-id = "MikpSrAF"
-version = "DhLPqzcn"
+version = "dUDC4cJQ"

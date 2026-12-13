@@ -2,11 +2,19 @@ hash-format = "sha256"
 
 [[files]]
 file = "changelog.md"
-hash = "85ed0c1ee3dc2cd8febafd1d7522ef64b174c82e8384a32a31e7967d88fb14d1"
+hash = "21191c4c0f53ff40db8738d786d7c79c72dca58112bd969bec460bda371fac45"
 
 [[files]]
 file = "config/cinderscapes.json"
 hash = "81f87b7d297a3636912a0b7f098b09499cf6bd1821ebade1c09f37b32c0f340a"
+
+[[files]]
+file = "config/comfortable_campfires.toml"
+hash = "04d83fc6f3b349acbe56e6892232b221ad3afea18b9ba2398b6bab14e34d1fb8"
+
+[[files]]
+file = "config/deeper_delvings/config.toml"
+hash = "1486c4b6701e07ad1a95ad43bd51ef7e8f77e810727c9a73ac8de212ec4f64ec"
 
 [[files]]
 file = "config/enderscape.json5"
@@ -98,7 +106,7 @@ hash = "3e65ff71bcbc46b716ddf5eb763ea1d9fc8436558f67e3eac34291a99b4c0a8f"
 
 [[files]]
 file = "config/simpleupdatechecker_modpack.json"
-hash = "9448f95ee6d0ced4701b047232bab87b3ad52dcc4cd0ce8a58f8140035c3e325"
+hash = "85a360f71f6879821f2846aa20f1ee27a1d3bc3132e0a3ccf404750b3009be86"
 
 [[files]]
 file = "config/simpleupdatechecker_modpack.release.json"
@@ -125,6 +133,10 @@ file = "config/terrestria/biome.json"
 hash = "89a13dbf963e45c4f5ba1cc3d0ad19282acd10bccc86e054eccaffa196338cec"
 
 [[files]]
+file = "config/zombieimprovements/config.toml"
+hash = "dc378fcf3b2352fc6f89200b7bcec44fcc7cc70eabb51ac6264e1d67860ad525"
+
+[[files]]
 file = "mods/JsonPatcher-1.1.1+mc.26.3-legacy-pb.jar"
 hash = "4e904d4813e63e27bd71dd185b61d0347a326d39fd0ffbde6d7949b586222723"
 
@@ -135,7 +147,7 @@ metafile = true
 
 [[files]]
 file = "mods/architectury-api.pw.toml"
-hash = "44391be60d4d86aca6997969089e5694e53f10e99d6c27c5001f24f85d688c87"
+hash = "1a23a853305b3f85d9441b3825fe616a92a4b198b059550ff9c6655f48127cc8"
 metafile = true
 
 [[files]]
@@ -150,12 +162,17 @@ metafile = true
 
 [[files]]
 file = "mods/balm.pw.toml"
-hash = "3f529d5fd5e99dbcba1364cfc68eefc9235e6956dcd05f4c6554116f89d9c9c9"
+hash = "46be4d885638873ee0ffe3aba8f661fababa4a0ee1ce0ac56d896ecac31c5338"
 metafile = true
 
 [[files]]
 file = "mods/banner-text.pw.toml"
 hash = "d70b3404473a9a7326e09518ff04302a59bec8da0da36be0da247b6df40d730c"
+metafile = true
+
+[[files]]
+file = "mods/bannerpoint.pw.toml"
+hash = "87ccb223d26c39ead0d88098bf747de85b751ab379ed8b14aa1071117762693a"
 metafile = true
 
 [[files]]
@@ -170,7 +187,7 @@ metafile = true
 
 [[files]]
 file = "mods/blockus.pw.toml"
-hash = "8cac4d39514461d685420a0a8eebf476396e59a3f7bb07d9940ec09251be4cbb"
+hash = "bb9df848eb058038e75e560557fe200ba873c4928240aaad1c6e556b7ca3f400"
 metafile = true
 
 [[files]]
@@ -205,17 +222,17 @@ metafile = true
 
 [[files]]
 file = "mods/cinderscapes.pw.toml"
-hash = "620d4b17f80109605450918802a72c858bb9f6d831e13a213c4e8dfe303d45c0"
+hash = "d1c955fd593741c660288e29043c8f2200af3d26620cf514c8ba344e1598bdb2"
 metafile = true
 
 [[files]]
 file = "mods/clifftree.pw.toml"
-hash = "9081c299ce910b1826fc04a7cd5e4644318e093525e38a66d9e2d871b0b140a5"
+hash = "0a18a476e0eaec6bd658c3c7dfb8e3cec23d40b43d2175831a2ad91d3bcac5a6"
 metafile = true
 
 [[files]]
 file = "mods/cloth-config.pw.toml"
-hash = "2b9727522c90a979eb9671ad7c5421443d91391b0697d1772146e6bfa19cb3c1"
+hash = "83e0dd998deba82a665b4a49ed93f144cc2615d10489ce0b2ed75c96040de4f6"
 metafile = true
 
 [[files]]
@@ -224,8 +241,23 @@ hash = "1b69e71b40598ff67a1c2afc5da4ebd02b0caec29a062fa1911b40ae3d868224"
 metafile = true
 
 [[files]]
+file = "mods/comfortable-campfires.pw.toml"
+hash = "c756108a1daac541465e73e05ef9cb1db7ef07a299571686f96d021ef8db709f"
+metafile = true
+
+[[files]]
 file = "mods/dark-paintings.pw.toml"
 hash = "fcbb7b7eb36f72d48682f47ce94d70affd8b745bdbb13174fb32c01717f4598e"
+metafile = true
+
+[[files]]
+file = "mods/deeper-delvings-polymer.pw.toml"
+hash = "c4569160d442a5c3880b131f241300fd3df4203c3c7e53e5d15fa7a65c4466b5"
+metafile = true
+
+[[files]]
+file = "mods/deeper-delvings.pw.toml"
+hash = "e9830b78b5168432b0bd692a8c40c8591c1a594d77d13d1d8a1f92a51f34edaf"
 metafile = true
 
 [[files]]
@@ -260,12 +292,12 @@ metafile = true
 
 [[files]]
 file = "mods/fabric-api.pw.toml"
-hash = "fb72a70cb53c63f1da4520c25c8a7d806cc1c733e827016615623b65d751852d"
+hash = "885cef171cd554df294b04f3076575912e2e13724e0cc25f2b914240e1198a33"
 metafile = true
 
 [[files]]
 file = "mods/fabric-language-kotlin.pw.toml"
-hash = "1811d49906aa7a1e7f1230535c6fec91be45129d028f7900cf35571a497e42b3"
+hash = "df3067d110b603115321ce67f9839cdbd9d7105551215b8e354f8d058fa8511d"
 metafile = true
 
 [[files]]
@@ -275,12 +307,12 @@ metafile = true
 
 [[files]]
 file = "mods/farmers-delight-refabricated.pw.toml"
-hash = "95bd6344ae23c9fc446b1878b2e7db35b94e95b27e98fde99b58164e74981898"
+hash = "2919fde1fb5a487d3c801bb570f442ada95b188880b9a991873ed4cde4b72a68"
 metafile = true
 
 [[files]]
 file = "mods/farmtweaks.pw.toml"
-hash = "5b466f490cd89b1b428b09a42ac6f816dd9e014076bcc50c1a55f4da79726291"
+hash = "344c969aba4092656c98fdf4eacdd1af4411acd26fa280f21f76c7c303b2be3c"
 metafile = true
 
 [[files]]
@@ -300,7 +332,12 @@ metafile = true
 
 [[files]]
 file = "mods/friends-and-foes.pw.toml"
-hash = "1cd214f4beea6460bfe0106c3e02e5ee23579486d7ab9479a75d12fa85982d3e"
+hash = "d67d4bef3c50b971cdcd1951b27e835b3634cc68be65abf478a934b6bfb85868"
+metafile = true
+
+[[files]]
+file = "mods/fzzy-config.pw.toml"
+hash = "c58c2833133c443be550bcdec3a2438b2dadeae2ebc2c6799e820cce86ce4b95"
 metafile = true
 
 [[files]]
@@ -335,12 +372,12 @@ metafile = true
 
 [[files]]
 file = "mods/lithium.pw.toml"
-hash = "bae28aaf888e212a4310264a51e585aa252051fcc2467c309670c7786b923ee5"
+hash = "e261f22c7f691acd2d361877e7142f71060d14f3d4cac4110940137c20ce997a"
 metafile = true
 
 [[files]]
 file = "mods/lithostitched.pw.toml"
-hash = "ccee57f34e035e85ebb41db22ba255b61aa885f69bd8ef2f7b818be7fa546750"
+hash = "94ab6e5087d2611affab953f3e7d368dcb860e99d6bcd4d360f7876101683ecf"
 metafile = true
 
 [[files]]
@@ -370,12 +407,7 @@ metafile = true
 
 [[files]]
 file = "mods/nightosphere.pw.toml"
-hash = "57aec77e1f5f1020745c55adcbc3020b3637cca8a3641fa04a5875073f80ef45"
-metafile = true
-
-[[files]]
-file = "mods/open-together.pw.toml"
-hash = "21e46fc2db837df93516c4c49ae2ef12f4b44de0e208fbf3d0987f0a2ba7dc2b"
+hash = "ab29c757799d603819235406503d46bc55f85dd9566dfdaa55495c7c07c8a7a6"
 metafile = true
 
 [[files]]
@@ -409,7 +441,7 @@ metafile = true
 
 [[files]]
 file = "mods/polydecorations.pw.toml"
-hash = "66dc20f7087d0d26c471e0bedaba8ff29def7fa71fc09f0a88b844e4f876d53f"
+hash = "ff3ce90fbdf42bfa9c57e1ae64f29e838e7309760aac093765613df028c653a4"
 metafile = true
 
 [[files]]
@@ -419,16 +451,16 @@ metafile = true
 
 [[files]]
 file = "mods/polyfactory.pw.toml"
-hash = "3696c7ee79d898f9c98d382d292fc9fc3837a287fd7ab6738b84fe744040f2b9"
+hash = "36610354250d83db9e3ea34775e619aad47c623afbc85b4ec12d9cf9a2db6491"
 metafile = true
 
 [[files]]
-file = "mods/polymania-extras-0.8.0.jar"
-hash = "9e065d929767ea7e45c171ed4d5d5114e5f972e623fa4e4d6533e8fb456d0160"
+file = "mods/polymania-extras-0.8.1.jar"
+hash = "c643bf330fd74744343a92b3982748b98a418bb09dfe8b992fa4ae950d4b6d65"
 
 [[files]]
 file = "mods/polymer-patch-bundle.pw.toml"
-hash = "d155c8f8431f6b4ea61838f3d41c6aa842754c054acdf4ddc5c52d3cbff9fd7a"
+hash = "0f45009f2e616371211455ee99975382df66e064fed24aec5be9d396d5d8c565"
 metafile = true
 
 [[files]]
@@ -438,17 +470,12 @@ metafile = true
 
 [[files]]
 file = "mods/polymer.pw.toml"
-hash = "9c6d5c22717d2c3081c6fa2e1be814e1c79db0872529b2aad0a84d5fb4f8bbb4"
+hash = "f0207aa5d2c72055611c642b78a917e4a274ca73c20cfc4d8722cffcd5395be4"
 metafile = true
 
 [[files]]
 file = "mods/ppetp.pw.toml"
 hash = "dbed4dcfbf6ba187b21090dccb609aa68084fa85b81b1c7526c4907c5e6a8e0c"
-metafile = true
-
-[[files]]
-file = "mods/puzzles-lib.pw.toml"
-hash = "9ca98e65b9c56937c03c43d7fd3d1964f16ba5b674fc8a48bd4c493c749ec1b5"
 metafile = true
 
 [[files]]
@@ -488,7 +515,7 @@ metafile = true
 
 [[files]]
 file = "mods/spark.pw.toml"
-hash = "9b0969e4afbc18124775c008361dc1cfb9a17e49098d93d067b6342a4a54427c"
+hash = "2c215241bffdedfaddc0ec02dd70be02010d5663b1a240e0dfb58fb1a5e1a0a5"
 metafile = true
 
 [[files]]
@@ -508,7 +535,7 @@ metafile = true
 
 [[files]]
 file = "mods/terrestria.pw.toml"
-hash = "a0146193e46ae0cfc2aa8f38db813f907037c40e1e939db732fc7f4ed3292e91"
+hash = "0aa74bc42dcea5524627887d8f894099d9e7696c838bcbebcd36d1a4fcb0777a"
 metafile = true
 
 [[files]]
@@ -547,13 +574,23 @@ hash = "7b463dab75b92f569035ad95537eea6f5b6dfd0b188fbb66eff20a3c0915a458"
 metafile = true
 
 [[files]]
+file = "mods/viafabric.pw.toml"
+hash = "9eb23663970cef1d682c62555cb4ebab8f401b14ecbeefa2c605f0099101584e"
+metafile = true
+
+[[files]]
 file = "mods/woodsandmires.pw.toml"
 hash = "5fdc37addfe7257ea3be2b157a824799cbfcba16622b597de474bb1f170711bc"
 metafile = true
 
 [[files]]
 file = "mods/yacl.pw.toml"
-hash = "7b82bfcde20d2ac0fb158c003caf5288523272ca462f519864ee424912e4e4dd"
+hash = "b8cf7111acc042453d826d6fa7725813ac32b65e7b1d026741323387023159a6"
+metafile = true
+
+[[files]]
+file = "mods/zombieimprovements.pw.toml"
+hash = "0bb33b3a71888ca97412672d91959da7d011211aa60a5ac87da9a5d262f2f7e9"
 metafile = true
 
 [[files]]
@@ -6378,6 +6415,10 @@ file = "resources/common/required/polymania/data/minecraft/tags/item_old/village
 hash = "b68c220d14b23788aea18f003c8db0258012b9a6c836b5b7377ad07145e1456d"
 
 [[files]]
+file = "resources/common/required/polymania/data/minecraft/timeline/day.json"
+hash = "3a366d8dae1259c66d14070a05ad3b7abc9862c425ef6dd1aeecc6d67adec0e4"
+
+[[files]]
 file = "resources/common/required/polymania/data/polymania/dialog/pause_screen_additions.json"
 hash = "dde1a96e58b86312ec82e8812d9e22001101fcbb8129f06eee16e768c2107a08"
 
@@ -6555,7 +6596,7 @@ hash = "b06ec9b05df3b495a5aa41c847aba4bfa53da91e902f81263b410f04c6445182"
 
 [[files]]
 file = "resources/common/required/polymania/pack.mcmeta"
-hash = "ef6784acb8a58b6278f41123e615730b02855e929b7b57ac72e0cfcd3a417585"
+hash = "406877e3c90e6f3255ee4ecc5a1cd532e0f6ce8ecb199800fab0fbfca7ade795"
 
 [[files]]
 file = "resources/common/required/translations-for-patboxs-mods.pw.toml"
