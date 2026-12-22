@@ -1,6 +1,6 @@
 name = "Comfortable Campfires"
 filename = "comfortable_campfires-2.0.1+26.1-snapshot-10-fabric.jar"
-side = "server"
+side = "both"
 
 [download]
 url = "https://cdn.modrinth.com/data/lOZBoyio/versions/3dQrrBky/comfortable_campfires-2.0.1%2B26.1-snapshot-10-fabric.jar"

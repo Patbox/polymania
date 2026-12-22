@@ -1,8 +1,20 @@
+# 0.8.2:
+- Updated ViaFabric (0.4.22+203-26.x -> 0.4.22+207-26.x):
+  - You can now join from 26.4.1!
+- Updated MidnightLib (1.10.0+26.3 -> 1.10.1+26.3)
+- Updated Fabric API (0.169.4+26.3 -> 0.170.0+26.3)
+- Updated Deeper Delvings (2.0.1+26.3 -> 2.0.2+26.3)
+- Updated Architectury API (22.1.7 -> 22.1.8)
+- Updated Bannerpoint (1.2.0+26.3 -> 1.2.1+26.3)
+- Updated Plushables (2.6.1+26.3 -> 2.6.2+26.3)
+- Updated KhazodaCore (1.0.4+26.3 -> 1.1.0+26.3)
+- Updated Farmer's Delight Refabricated (26.3-3.6.31+refabricated -> 26.3-3.6.32+refabricated)
+
 # 0.8.1:
 - Added Deeper Delvings by pajic: https://modrinth.com/mod/deeper-delvings
   - Adds new mineshaft and dungeon variants, as well a new spider variant and few blocks.
   - Deepslate Dungeon variants are disabled temponarily, as to not duplicate the Mossy Deepslate blocks.
-  - Handle via Polymer Patch by Patbox: https://modrinth.com/mod/deeper-delvings-polymer
+  - Handled via Polymer Patch by Patbox: https://modrinth.com/mod/deeper-delvings-polymer
 - Added Bannerpoint by pajic: https://modrinth.com/mod/bannerpoint
   - Allows you to turn banners into waypoints on the locator bar.
 - Added Zombie Improvements by pajic: https://modrinth.com/mod/zombieimprovements

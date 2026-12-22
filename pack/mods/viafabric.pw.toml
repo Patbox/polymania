@@ -1,13 +1,13 @@
 name = "ViaFabric"
-filename = "ViaFabric-0.4.22+203-26.x.jar"
+filename = "ViaFabric-0.4.22+207-26.x.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/YlKdE5VK/versions/wNLPnJK1/ViaFabric-0.4.22%2B203-26.x.jar"
+url = "https://cdn.modrinth.com/data/YlKdE5VK/versions/8NaOQVJH/ViaFabric-0.4.22%2B207-26.x.jar"
 hash-format = "sha512"
-hash = "79b5113ba65dd48c400a6c0a04590603bbf94f234082b7d0390d7f5e3f8883b0839e2d1a72719dbce6bfb9ede7c426bd88c13cf4cf85fbcbe756fed6d1dd383c"
+hash = "5001676b8134161d47d80c5fd5a98fe15713c20c760c41c49bb5ffadb50fe55215404c3efaed806fb27554374145471dc4a9fe249e3d0622d968f34fa961a95f"
 
 [update]
 [update.modrinth]
 mod-id = "YlKdE5VK"
-version = "wNLPnJK1"
+version = "8NaOQVJH"
